@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.360dialog/mcp",
+  "title": "360dialog",
+  "description": "Manage WhatsApp Business accounts on 360Dialog: channels, templates, sandbox, inbox, and more.",
+  "version": "2.9.0",
+  "websiteUrl": "https://www.360dialog.com",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/360Dialog-berlin/360dialog-mcp-server/main/images/360dialog-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/360Dialog-berlin/360dialog-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.360dialog.com/mcp"
+    }
+  ]
+}
